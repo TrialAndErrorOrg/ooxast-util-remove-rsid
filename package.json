@@ -1,14 +1,14 @@
 {
   "name": "ooxast-util-remove-rsid",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Cleans all the rsid tags from an ooxast tree, and merges `w:r` elements if they only differ by rsid values.",
   "license": "GPL-3.0-or-later",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TrialAndErrorOrg/parsers.git",
+    "url": "git+https://github.com/TrialAndErrorOrg/trialanderror.git",
     "directory": "libs/ooxast/ooxast-util-remove-rsid"
   },
-  "homepage": "https://github.com/TrialAndErrorOrg/parsers/tree/main/libs/ooxast/ooxast-util-remove-rsid#readme",
+  "homepage": "https://github.com/TrialAndErrorOrg/trialanderror/tree/main/libs/ooxast/ooxast-util-remove-rsid#readme",
   "author": "Thomas F. K. Jorna <hello@tefkah.com>",
   "type": "module",
   "keywords": [
